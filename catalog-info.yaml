@@ -1,0 +1,18 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: nodejs-app-2
+  description: nodejs-app-2
+  annotations:
+    github.com/project-slug: ram-git-dev/nodejs-app-2
+    backstage.io/techdocs-ref: dir:.
+    backstage.io/kubernetes-id: nodejs-app-2
+    argocd/app-name: nodejs-app-2
+spec:
+  type: service
+  lifecycle: experimental
+  owner: user:default/ram-git-dev
+  
+  dependsOn:
+    - resource:nodejs-app-2-db
+  
